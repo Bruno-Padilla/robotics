@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Sweet alert-->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+        
+        <!--Email js-->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        <script type="text/javascript"> emailjs.init('oCnmfcJRzb_I8W6Rx')</script>
+        
+        <!--Internal files-->
+        <script type="module" src="./js/selected-project.js"></script>
+        <link rel="stylesheet" href="./css/selected-project.css">
+        <title>Selected Project</title>
+    </head>
+
+    <body>
+        <!-- - - HEADER - - -->
+        <header></header>
+
+        <!-- - - CONTAINER - - -->
+        <div class="container">
+            <div class="main-box">
+                <!-- - - LEFT SIDE - - -->
+                <div class="left-side">
+                    <p class="title">Video</p>
+                    <div class="content-box">
+                        <div class="content"></div>
+                    </div>
+                </div>
+
+                <!-- - - RIGHT SIDE - - -->
+                <div class="right-side">
+                    <button id="video-btn">Video</button>
+                    <!--<button id="description-btn">Description</button>-->
+                    <button id="notes-btn">Notes</button>
+                    <button id="functionality-btn">How It Works</button>
+                    <button id="components-btn">Electric Components</button>
+                    <!--<button id="diagrams-btn">Electric Diagrams</button>-->
+                    <button id="technologies-btn">Used Technologies</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- - - FOOTER - - -->
+        <footer>© Brunniel 2026</footer>
+    </body>
+</html>
