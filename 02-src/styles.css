@@ -1,0 +1,103 @@
+/* - - - GLOBAL STYLES - - - */
+:root {
+    --body-background-color: #352F44;
+    --card-background-color: #5C5470;
+    --title-color: #B9B4C7;
+    --text-color: #FAF0E6;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--body-background-color);
+}
+
+
+/* - - - MAIN TITLE - - - */
+h1 {
+    font-size: 75px;
+    text-align: center;
+    color: white;
+    -webkit-text-stroke: 2px var(--title-color);
+    margin: 15px 0 30px;
+}
+
+
+/* - - - CARD'S CONTAINER - - - */
+.projects-container {
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 40px 0;
+}
+
+
+/* - - - CARDS - - - */
+.project-card {
+    width: 500px;
+    height: 350px;
+    background-color: var(--card-background-color);
+    border: 1px solid white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card .image {
+    background-color: beige;
+    border: 1px solid white;
+    flex: 2 1 0;
+    min-height: 0;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-card .text {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project-card .name {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--title-color);
+}
+
+.project-card .description {
+    font-size: 25px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.project-link {
+    text-decoration: none;
+    color: var(--body-background-color);
+}
+
+
+/* - - - FOOTER - - - */
+footer {
+    background-color: var(--card-background-color);
+    color: var(--text-color);
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
