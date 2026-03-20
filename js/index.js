@@ -29,7 +29,7 @@ async function loadProjects() {
         generatedHTML += `
         <a href="./selected-project.html?project=${toKebabCase(project.name)}" class="project-link">
         <div class="project-card">
-        <div class="image-space"><img src="./images/${toKebabCase(project.name)}.png"></div>
+        <div class="image-space"><img src="./assets/images/${toKebabCase(project.name)}/cover.png"></div>
         <div class="text">
         <p class="project-name">${project.name}</p>
         <p class="project-description">${project.description}</p>
