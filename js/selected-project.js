@@ -153,6 +153,20 @@ async function updateProjectNotes(newNotes) {
         await updateDoc(project.ref, {
             notes: newNotes,
         });
+
+        // Send update notification to gmail
+        const serviceID = 'default_service';
+        const templateID = 'template_e14mdgi';
+
+        await emailjs.send(
+            serviceID,
+            templateID,
+            {
+                project: toTitleCase(selectedProject), 
+                message: newNotes
+            }
+        );
+        
     
         // Notify the user for the successfull upload
         Swal.fire({

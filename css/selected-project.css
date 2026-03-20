@@ -64,6 +64,11 @@ header h2 {
     color: var(--body-background-color);
 }
 
+.main-box button:hover {
+    cursor: pointer;
+}
+
+
 
 /* - - - - - LEFT SIDE - - - - - */
 .main-box .left-side {
@@ -180,9 +185,6 @@ header h2 {
     height: 60px;
 }
 
-.main-box .right-side button:hover {
-    cursor: pointer;
-}
 
 
 /* - - - - - FOOTER - - - - - */
